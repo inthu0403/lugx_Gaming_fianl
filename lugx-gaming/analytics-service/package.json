@@ -1,0 +1,18 @@
+{
+  "name": "lugx-analytics-service",
+  "version": "1.0.0",
+  "description": "Analytics service for Lugx Gaming",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "clickhouse": "^2.6.0",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
